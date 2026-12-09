@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anish & Astha — 18, 19 & 20 January 2027</title>
+<meta name="description" content="You are warmly invited to the wedding of Anish Thakur and Astha Rathour, Dharampur, Mandi (HP).">
+<link href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Tiro+Devanagari+Hindi:ital@0;1&family=Italiana&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#F3EADB;--accent:#D9B26A;--gold:#E2BC72}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(90% 75% at 50% 40%,#36302a,#0b0910 78%) fixed;color:var(--ink);font-family:"Cormorant Garamond","Tiro Devanagari Hindi",Georgia,serif;overflow-x:hidden}
+body.lock{overflow:hidden;height:100vh}
+body:before{content:"";position:fixed;inset:0;background:url(paper.webp);background-size:300px;mix-blend-mode:screen;opacity:.9;pointer-events:none;z-index:0}
+.gold{background:linear-gradient(100deg,#e9cc8a 0%,#fff4d6 30%,#e2bd70 55%,#fff1c9 75%,#d8b062 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.script{font-family:Corinthia,cursive;line-height:.9}
+.disp{font-family:Italiana,serif;letter-spacing:.04em}
+.deva{font-family:"Tiro Devanagari Hindi",serif}
+.cap{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);font-weight:500}
+.body{font-size:22px;line-height:1.5;font-style:italic;color:#e8dcc6}
+.sm{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:#cdbf9f;line-height:1.8}
+.div{width:300px;max-width:80%;height:44px;margin:18px auto;background:url(divider.webp) center/contain no-repeat;mix-blend-mode:screen}
+main{position:relative;z-index:1;max-width:520px;margin:0 auto}
+section{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 28px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1s ease;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.name{font-size:clamp(64px,19vw,88px)}
+/* opening */
+#gate{position:fixed;inset:0;z-index:50;background:#0c1822;display:flex;justify-content:center;transition:transform 1.3s cubic-bezier(.7,0,.2,1),opacity 1s;}
+#gate.gone{transform:translateY(-100%);pointer-events:none}
+#frame{position:relative;height:100%;aspect-ratio:9/16;max-width:100vw;overflow:hidden;cursor:pointer}
+#frame video,#frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#frame:before{content:"";position:absolute;left:0;right:0;top:0;height:22%;background:linear-gradient(rgba(8,6,12,.75),transparent);z-index:2}
+.gtop{position:absolute;top:4%;left:0;right:0;text-align:center;z-index:3}
+.gtop .script{font-size:clamp(48px,14vw,70px)}
+.gtop .cap{font-size:11px;color:#cdbf9f;margin-top:6px}
+#names{position:absolute;left:27%;right:27%;top:33%;height:31%;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:3}
+#names div{font-size:clamp(70px,22vw,100px);line-height:.82;filter:drop-shadow(0 2px 10px rgba(0,0,0,.8));clip-path:inset(-20% 100% -20% 0);transition:clip-path 1.2s ease-out}
+#names .amp{font-size:clamp(42px,13vw,60px);margin:2px 0}
+#names.on div{clip-path:inset(-20% 0 -20% 0)}
+#names.on .amp{transition-delay:.9s}#names.on .b{transition-delay:1.2s}
+#hint{position:absolute;bottom:6%;left:0;right:0;text-align:center;z-index:3;font-style:italic;font-size:20px;color:#e8dcc6;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+#enter{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);z-index:4;background:none;border:1px solid var(--gold);color:var(--ink);padding:12px 30px;font:500 14px "Cormorant Garamond",serif;letter-spacing:.3em;text-transform:uppercase;border-radius:40px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity 1s,background .3s}
+#enter.show{opacity:1;pointer-events:auto}
+#enter:hover{background:rgba(226,188,114,.18)}
+/* hero */
+.hero{position:relative}
+.hero .script{font-size:clamp(90px,28vw,150px)}
+/* date */
+.foilwrap{position:relative;margin:22px 0 6px;padding:10px 6px}
+.nums{display:flex;justify-content:center;gap:clamp(14px,6vw,34px);align-items:flex-end}
+.bignum{font-size:clamp(70px,22vw,110px);line-height:1}
+#foil{position:absolute;inset:0;width:100%;height:100%;border-radius:6px;touch-action:none;cursor:grab;transition:opacity 1s}
+#foil.done{opacity:0;pointer-events:none}
+/* events */
+.arch{width:min(250px,64vw);mix-blend-mode:screen;margin:6px 0}
+.ev{display:flex;justify-content:space-between;align-items:baseline;width:100%;max-width:400px;padding:12px 4px;border-bottom:1px solid rgba(217,178,106,.28);font-size:24px;text-align:left}
+.ev span{color:var(--accent);font-size:20px;letter-spacing:.08em;white-space:nowrap}
+.day h2{font-size:clamp(32px,9vw,44px);margin:6px 0 4px;font-weight:400}
+.btn{display:inline-block;margin-top:14px;padding:12px 28px;border:1px solid var(--gold);border-radius:40px;color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.28em;text-transform:uppercase;transition:background .3s}
+.btn:hover{background:rgba(226,188,114,.18)}
+.mono{width:150px;height:150px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;position:relative;margin-bottom:22px}
+.mono:before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px solid rgba(226,188,114,.55)}
+.mono .script{font-size:78px;padding-top:6px}
+#snd{position:fixed;right:14px;bottom:14px;z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:rgba(12,10,18,.7);color:var(--gold);font-size:18px;cursor:pointer;display:none;backdrop-filter:blur(6px)}
+#scrollhint{position:absolute;bottom:26px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);animation:pulse 2s infinite}
+</style></head>
+<body class="lock">
+
+<div id="gate">
+ <div id="frame">
+  <img id="first" src="opening-first.webp" alt="">
+  <video id="film" src="opening.mp4" playsinline muted preload="auto" style="opacity:0"></video>
+  <video id="loop" src="loop.mp4" playsinline muted loop preload="auto" style="opacity:0"></video>
+  <div class="gtop"><div class="script gold">You're invited</div><div class="cap">to a wedding in Dharampur</div></div>
+  <div id="names"><div class="script gold a">Anish</div><div class="script gold amp">&amp;</div><div class="script gold b">Astha</div></div>
+  <div id="hint">Tap to light the lamp<br><span class="deva" style="font-size:16px;color:#cdbf9f">दीया जलाने के लिए छुएँ</span></div>
+  <button id="enter">Open the invitation</button>
+ </div>
+</div>
+<button id="snd" aria-label="Toggle music">♪</button>
+<audio id="bgm" src="theme.mp3" loop preload="auto"></audio>
+
+<main>
+ <section class="hero" style="min-height:100svh">
+  <div class="cap rv">Welcome to the wedding of</div>
+  <div class="script gold name rv" style="--d:.2s;font-size:clamp(90px,28vw,150px);margin-top:14px">Anish</div>
+  <div class="script rv" style="--d:.4s;font-size:60px;color:var(--accent)">&amp;</div>
+  <div class="script gold name rv" style="--d:.6s;font-size:clamp(90px,28vw,150px)">Astha</div>
+  <div class="deva rv" style="--d:.8s;font-size:22px;color:var(--accent);margin-top:14px">अनीश &nbsp;·&nbsp; आस्था</div>
+  <div class="cap rv" style="--d:1s;margin-top:18px;font-size:12px">Dharampur · Mandi (HP)</div>
+  <div id="scrollhint">Scroll down</div>
+ </section>
+
+ <section id="date">
+  <div class="cap rv">The Date</div>
+  <div class="div rv"></div>
+  <div class="foilwrap rv">
+   <div class="nums">
+    <div><div class="disp bignum gold">18</div><div class="cap" style="font-size:11px">Mon</div></div>
+    <div><div class="disp bignum gold">19</div><div class="cap" style="font-size:11px">Tue</div></div>
+    <div><div class="disp bignum gold">20</div><div class="cap" style="font-size:11px">Wed</div></div>
+   </div>
+   <canvas id="foil"></canvas>
+  </div>
+  <div class="cap rv" id="scratchcap" style="font-size:11px;margin-top:4px">✦ Scratch to reveal the date ✦</div>
+  <div class="disp rv" style="font-size:40px;margin-top:14px">January</div>
+  <div class="cap rv" style="margin-top:6px;letter-spacing:.5em">2027</div>
+  <div class="div rv"></div>
+  <div class="body rv">Three days of celebration<br>Village Jhadiyar, Dharampur</div>
+ </section>
+
+ <section id="invite">
+  <div class="deva gold rv" style="font-size:32px">॥ श्री गणेशाय नमः ॥</div>
+  <div class="div rv"></div>
+  <div class="body rv">With the blessings of our elders</div>
+  <div class="disp rv" style="font-size:34px;margin:16px 0 4px;line-height:1.25">Sh. Baldev Singh</div>
+  <div class="cap rv" style="font-size:12px">&amp;</div>
+  <div class="disp rv" style="font-size:34px;margin:4px 0 16px;line-height:1.25">Late Smt. Bimla Devi</div>
+  <div class="div rv"></div>
+  <div class="body rv">you are warmly invited to<br>the wedding of</div>
+ </section>
+
+ <section id="couple">
+  <div class="script gold name rv">Anish Thakur</div>
+  <div class="cap rv" style="margin-top:12px;font-size:11px">Son of</div>
+  <div class="sm rv">Smt. Puneeta Kumari<br>w/o Sh. Ramesh Kumar</div>
+  <div class="div rv"></div>
+  <div class="body rv">with</div>
+  <div class="script gold name rv" style="margin-top:8px">Astha Rathour</div>
+  <div class="cap rv" style="margin-top:12px;font-size:11px">Daughter of</div>
+  <div class="sm rv">Smt. Neelama Kumari<br>w/o Late Sh. Parveen Kumar</div>
+ </section>
+
+ <section class="day" id="d1">
+  <div class="cap rv">The celebrations</div>
+  <h2 class="disp gold rv">Monday, 18 January</h2>
+  <img class="arch rv" src="fn-sangeet.webp" alt="Sangeet">
+  <div class="ev rv"><b>Ladies Sangeet</b><span>7:00 AM</span></div>
+  <div class="ev rv"><b>Ganpati Poojan</b><span>8:30 AM</span></div>
+  <div class="ev rv"><b>Sand Samhoot</b><span>9:30 AM</span></div>
+  <div class="ev rv"><b>Sehra Bandi</b><span>11:30 AM</span></div>
+ </section>
+ <section class="day" id="d2">
+  <div class="cap rv">The celebrations</div>
+  <h2 class="disp gold rv">Tuesday, 19 January</h2>
+  <img class="arch rv" src="fn-wedding.webp" alt="Wedding">
+  <div class="ev rv"><b>Departure of Barat</b><span>9:00 AM</span></div>
+  <div class="ev rv"><b>Lagan</b><span>10:30 AM</span></div>
+ </section>
+ <section class="day" id="d3">
+  <div class="cap rv">The celebrations</div>
+  <h2 class="disp gold rv">Wednesday, 20 January</h2>
+  <img class="arch rv" src="fn-mehendi.webp" alt="Vadhu Parvesh">
+  <div class="ev rv"><b>Vadhu Parvesh</b><span>9:00 AM</span></div>
+  <div class="ev rv"><b>Dham</b><span>2:00 PM</span></div>
+ </section>
+
+ <section id="loc">
+  <div class="cap rv">Location</div>
+  <div class="div rv"></div>
+  <div class="disp gold rv" style="font-size:clamp(40px,13vw,58px);letter-spacing:.14em">DHARAMPUR</div>
+  <div class="body rv" style="margin-top:18px;font-size:27px">Village Jhadiyar</div>
+  <div class="sm rv" style="margin-top:8px">P.O. Kango Ka Gehra<br>Teh. Dharampur<br>Mandi, Himachal Pradesh</div>
+  <a class="btn rv" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Jhadiyar+Kango+Ka+Gehra+Dharampur+Mandi+Himachal+Pradesh">Open in Google Maps</a>
+  <div class="div rv"></div>
+  <div class="body rv" style="font-size:20px">For any assistance, contact</div>
+  <div class="disp gold rv" style="font-size:30px;margin-top:6px">+91 98765 43210</div>
+  <a class="btn rv" href="tel:+919876543210">Call</a>
+  <a class="btn rv" target="_blank" rel="noopener" href="https://wa.me/919876543210?text=We%20will%20be%20joining%20the%20wedding%20of%20Anish%20%26%20Astha">WhatsApp</a>
+ </section>
+
+ <section id="end">
+  <div class="mono rv"><div class="script gold">A&amp;A</div></div>
+  <div class="cap rv">With love</div>
+  <div class="body rv" style="margin-top:6px">the Thakur and Rathour families</div>
+  <div class="div rv"></div>
+  <div class="script gold rv" style="font-size:clamp(70px,22vw,100px)">Anish &amp; Astha</div>
+  <div class="cap rv" style="margin-top:14px;font-size:12px">18 · 19 · 20 January 2027</div>
+ </section>
+</main>
+
+<script>
+const $=s=>document.querySelector(s);
+const loopv=$('#loop'),film=$('#film'),gate=$('#gate'),bgm=$('#bgm'),snd=$('#snd'),names=$('#names'),enter=$('#enter');
+let started=false;
+function start(){
+  if(started)return;started=true;
+  $('#hint').style.display='none';
+  film.style.opacity=1;film.currentTime=0.3;film.playbackRate=1.2;film.play().catch(()=>{});
+  bgm.volume=.6;bgm.play().then(()=>{snd.style.display='block'}).catch(()=>{});
+  setTimeout(()=>names.classList.add('on'),4300);
+  // when the film ends, hand over to the looping flame so the diya keeps burning
+  let swapped=false;
+  const swap=()=>{if(swapped)return;swapped=true;loopv.currentTime=0;loopv.play().catch(()=>{});loopv.style.opacity=1;setTimeout(()=>{film.style.opacity=0},120);enter.classList.add('show')};
+  film.addEventListener('ended',swap);
+  film.addEventListener('timeupdate',()=>{if(film.duration-film.currentTime<.05)swap()});
+  setTimeout(()=>{if(!swapped)swap()},6500);
+}
+$('#frame').addEventListener('click',e=>{if(e.target!==enter)start()});
+enter.addEventListener('click',()=>{gate.classList.add('gone');document.body.classList.remove('lock');window.scrollTo(0,0);setTimeout(()=>{gate.style.display='none';reveal()},1300)});
+snd.addEventListener('click',()=>{if(bgm.paused){bgm.play();snd.style.opacity=1}else{bgm.pause();snd.style.opacity=.5}});
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+function reveal(){document.querySelectorAll('.rv').forEach((el,i)=>{if(!el.dataset.o){el.dataset.o=1;io.observe(el)}})}
+// stagger within sections
+document.querySelectorAll('section').forEach(s=>s.querySelectorAll('.rv').forEach((el,i)=>{if(!el.style.getPropertyValue('--d'))el.style.setProperty('--d',(i*.12)+'s')}));
+// scratch foil
+const cv=$('#foil'),cx=cv.getContext('2d');
+function sizeFoil(){const r=cv.getBoundingClientRect();cv.width=r.width*devicePixelRatio;cv.height=r.height*devicePixelRatio;
+ const g=cx.createLinearGradient(0,0,cv.width,cv.height*.4);g.addColorStop(0,'#e2bc72');g.addColorStop(.38,'#ecd3a3');g.addColorStop(.55,'#e2bc72');g.addColorStop(.72,'#ecd3a3');g.addColorStop(1,'#e2bc72');
+ cx.globalCompositeOperation='source-over';cx.fillStyle=g;cx.fillRect(0,0,cv.width,cv.height);
+ cx.fillStyle='rgba(90,67,26,.55)';cx.font=`${14*devicePixelRatio}px "Cormorant Garamond"`;cx.textAlign='center';cx.fillText('✦  SCRATCH  ✦',cv.width/2,cv.height/2);}
+sizeFoil();document.fonts.ready.then(sizeFoil);
+let down=false,checks=0;
+function scratch(e){if(!down)return;const r=cv.getBoundingClientRect();const x=(e.clientX-r.left)*devicePixelRatio,y=(e.clientY-r.top)*devicePixelRatio;
+ cx.globalCompositeOperation='destination-out';cx.beginPath();cx.arc(x,y,24*devicePixelRatio,0,7);cx.fill();
+ if(++checks%12===0)check();}
+function check(){const d=cx.getImageData(0,0,cv.width,cv.height).data;let c=0,n=0;for(let i=3;i<d.length;i+=64){n++;if(d[i]<20)c++}if(c/n>.45)finish()}
+function finish(){cv.classList.add('done');$('#scratchcap').style.opacity=0}
+cv.addEventListener('pointerdown',e=>{down=true;cv.setPointerCapture(e.pointerId);scratch(e)});
+cv.addEventListener('pointermove',scratch);cv.addEventListener('pointerup',()=>down=false);
+// auto-reveal when scrolled past if not scratched
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!cv.dataset.t){cv.dataset.t=1;setTimeout(()=>{if(!cv.classList.contains('done'))finish()},9000)}}),{threshold:.6}).observe(cv);
+</script>
+</body></html>
